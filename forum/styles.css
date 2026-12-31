@@ -149,6 +149,41 @@ h1 {
   line-height: 1.5;
 }
 
+.attachment {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 1px solid #b7c3d0;
+  background: #f4f7fb;
+}
+
+.attachment-label,
+.attachment-name {
+  margin: 0;
+  font-size: 12px;
+}
+
+.attachment-label {
+  color: #4d6278;
+}
+
+.attachment-name {
+  margin-top: 2px;
+  font-weight: bold;
+}
+
+.attachment audio {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.attachment-download {
+  display: inline-block;
+  margin-top: 8px;
+  color: #1f4e79;
+  font-size: 12px;
+}
+
 @media (max-width: 700px) {
   .screenshot {
     margin: 0;
