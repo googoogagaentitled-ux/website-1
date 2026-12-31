@@ -65,24 +65,8 @@ body {
   background: #000;
 }
 
-.pause-link {
-  position: absolute;
-  left: 50%;
-  bottom: 48px;
-  transform: translateX(-50%);
-  margin: 0;
-  max-width: calc(100% - 16px);
-  padding: 8px 12px;
-  background: rgba(0, 0, 0, 0.8);
-  color: #fff;
-  font-size: 0.95rem;
-  overflow-wrap: anywhere;
-  text-align: center;
-}
-
 .player[hidden],
-.empty-message[hidden],
-.pause-link[hidden] {
+.empty-message[hidden] {
   display: none;
 }
 
