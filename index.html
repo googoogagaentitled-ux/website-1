@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wierd hitbox</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1 class="title">Video</h1>
+
+      <label class="choose-button" for="video-input">Choose video</label>
+      <input
+        id="video-input"
+        class="video-input"
+        type="file"
+        accept="video/*"
+      />
+
+      <p id="empty-message" class="empty-message">
+        Pick a video from your computer to play it here.
+      </p>
+
+      <video id="player" class="player" controls hidden></video>
+
+      <p class="description">Wierd hitbox</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
