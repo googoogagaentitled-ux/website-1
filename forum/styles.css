@@ -115,6 +115,15 @@ h1 {
 .avatar-t { background: #8a6a3a; }
 .avatar-c { background: #8a4b3a; }
 .avatar-d { background: #3a6a6a; }
+.avatar-x { background: #111; }
+
+.censor-bar {
+  display: block;
+  width: 96px;
+  height: 14px;
+  margin: 0 auto 6px;
+  background: #000;
+}
 
 .user strong,
 .user span {
