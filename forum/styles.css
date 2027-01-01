@@ -114,6 +114,7 @@ h1 {
 .avatar-o { background: #6a5a8a; }
 .avatar-t { background: #8a6a3a; }
 .avatar-c { background: #8a4b3a; }
+.avatar-v { background: #3a6a6a; }
 
 .user strong,
 .user span {
@@ -147,6 +148,7 @@ h1 {
 .body p {
   margin: 0;
   line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .attachment {
